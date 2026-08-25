@@ -1,0 +1,23 @@
+# 参考画像（本人写真・版権素材）は公開リポジトリに絶対に含めない
+my/
+sozai/
+
+# Codex 委譲用プロンプト（ローカル専用）
+.codex/
+REVIEW_HANDOFF.md
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 作業用
+*.log
+node_modules/
+__pycache__/
+
+# 検証時の作業ファイル
+.playwright-mcp/
+/*.png
